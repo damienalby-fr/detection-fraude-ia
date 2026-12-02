@@ -1,134 +1,135 @@
-# detection-fraude-ia
-# Détection de la fraude à l'affranchissement par l'IA – La Poste
+# Détection de la fraude à l’affranchissement par l’IA — La Poste
 
-**EDHEC Business School | Transformation digitale, intelligence artificielle et méthodes agiles**
+**Étude de cas académique réalisée à l’EDHEC Business School**  
+Transformation digitale, intelligence artificielle et méthodes agiles
 
-> Étude de cas académique portant sur la conception d'une solution d'intelligence artificielle destinée à détecter les fraudes à l'affranchissement, protéger les revenus et améliorer la performance opérationnelle de La Poste.
+> Ce projet explore la conception d’une solution d’intelligence artificielle pour détecter les fraudes à l’affranchissement de colis internationaux et aider les équipes opérationnelles dans leurs contrôles.
 
-## 1. Présentation du projet
+## Sommaire
 
-Ce projet explore la conception d'une solution de détection automatisée des fraudes à l'affranchissement des colis internationaux.
+- [Présentation du projet](#présentation-du-projet)
+- [Problématique métier](#problématique-métier)
+- [Solution envisagée](#solution-envisagée)
+- [Démarche produit et choix étudiés](#démarche-produit-et-choix-étudiés)
+- [Feuille de route proposée](#feuille-de-route-proposée)
+- [Indicateurs et risques](#indicateurs-et-risques)
+- [Conduite du changement](#conduite-du-changement)
+- [Mon rôle et le travail collectif](#mon-rôle-et-le-travail-collectif)
+- [Périmètre et limites](#périmètre-et-limites)
+- [Contexte académique](#contexte-académique)
 
-L'étude porte sur les activités de traitement des colis de La Poste, avec la plateforme industrielle courrier (PIC) de Roissy-Charles-de-Gaulle identifiée comme site pilote potentiel.
+## Présentation du projet
 
-L'objectif est de faire évoluer les contrôles manuels, longs et fastidieux, vers un processus de détection automatisé, tout en conservant la responsabilité de la décision finale aux opérateurs humains.
+Cette étude porte sur la conception d’une solution de détection des fraudes à l’affranchissement de colis internationaux traités par La Poste. La plateforme industrielle courrier (PIC) de Roissy-Charles-de-Gaulle est envisagée comme site pilote potentiel.
 
-**Trois enjeux principaux ont été identifiés :**
-- Protéger les revenus en réduisant les fraudes à l'affranchissement non détectées.
-- Améliorer l'efficacité des contrôles et de la détection des anomalies.
-- Accompagner les collaborateurs grâce à la donnée et à des outils d'aide à la décision reposant sur l'IA.
+L’objectif proposé est de compléter les contrôles manuels par un dispositif d’aide à la détection. Les colis signalés seraient orientés vers un contrôle humain : l’IA aiderait à repérer les situations à examiner, tandis que les opérateurs conserveraient la responsabilité de la décision finale.
 
-## 2. Problématique métier
+L’étude examine trois enjeux :
 
-L'étude identifie la fraude à l'affranchissement comme une source potentielle importante de pertes financières.
+- Réduire les fraudes à l’affranchissement non détectées.
+- Améliorer l’efficacité des contrôles.
+- Accompagner les équipes opérationnelles avec des outils d’aide à la décision.
 
-L'analyse initiale s'appuie sur une estimation de perte de revenus pouvant atteindre 20 % dans le secteur d'activité étudié. Ce chiffre constitue une hypothèse utilisée dans le cadre de l'étude académique et non une mesure vérifiée des pertes réelles de La Poste.
+## Problématique métier
 
-Le périmètre proposé se concentre sur les colis internationaux expédiés par des professionnels et traités par la plateforme de Roissy.
+La fraude à l’affranchissement est étudiée comme une source potentielle de pertes financières et de charge de contrôle.
 
-## 3. Solution produit envisagée
+L’analyse initiale mentionne une estimation pouvant atteindre 20 % de perte de revenus dans le secteur étudié. **Cette estimation est une hypothèse utilisée dans le cadre du travail académique ; elle ne constitue pas une mesure vérifiée des pertes de La Poste.**
 
-La solution proposée repose sur un modèle de Deep Learning capable d'identifier les étiquettes d'affranchissement potentiellement frauduleuses.
+Le périmètre envisagé se concentre sur les colis internationaux expédiés par des professionnels et traités par la plateforme de Roissy.
 
-Le processus envisagé comprend cinq étapes :
+## Solution envisagée
 
-1. **Scan et acquisition** – Collecte des images des étiquettes et des informations relatives aux colis.
-2. **Analyse par l'IA** – Comparaison des informations visuelles et textuelles avec les données de référence disponibles.
-3. **Évaluation du risque** – Attribution d'un niveau de risque à chaque colis.
-4. **Contrôle humain** – Orientation des colis suspects vers un circuit de vérification spécifique.
-5. **Résolution** – Détermination de la suite à donner après vérification humaine.
+La solution étudiée repose sur l’utilisation de modèles de Deep Learning pour signaler des étiquettes d’affranchissement potentiellement frauduleuses.
 
-L'intelligence artificielle est conçue comme un outil d'aide à la décision. La responsabilité de la décision finale reste humaine.
+Le processus cible envisagé comprend cinq étapes :
 
-## 4. Démarche produit et choix stratégiques
+1. **Acquisition** — Collecter les images des étiquettes et les informations associées aux colis.
+2. **Analyse** — Comparer les éléments visuels et textuels aux données de référence disponibles.
+3. **Évaluation du risque** — Attribuer un niveau de risque afin de prioriser les contrôles.
+4. **Contrôle humain** — Orienter les colis signalés vers un circuit de vérification.
+5. **Résolution** — Laisser les équipes déterminer la suite à donner après vérification.
 
-Trois pistes de solutions ont été étudiées :
+Cette solution est une proposition de conception. Elle n’a pas été développée ni testée en conditions opérationnelles dans le cadre de l’étude.
+
+## Démarche produit et choix étudiés
+
+Trois pistes ont été examinées :
 
 - Remplacer les étiquettes actuelles par des étiquettes sécurisées intégrant un QR Code.
-- Renforcer les contrôles de validité de l'affranchissement dès le dépôt du colis.
-- Remplacer une partie des contrôles et audits manuels par des modèles prédictifs d'intelligence artificielle.
+- Renforcer les contrôles de validité de l’affranchissement dès le dépôt du colis.
+- Utiliser des modèles prédictifs pour compléter les contrôles et audits manuels.
 
-La troisième option a été retenue à l'issue d'une analyse qualitative des bénéfices attendus, des risques et de la faisabilité.
+La troisième piste a été retenue dans l’étude à l’issue d’une analyse qualitative de la valeur attendue, des risques et de la faisabilité.
 
-L'approche proposée s'appuie sur les données et les compétences internes existantes, en associant les équipes opérationnelles dès la phase de conception.
+L’approche proposée suppose de mobiliser les données et compétences internes disponibles et d’associer les équipes opérationnelles dès la conception.
 
-## 5. Feuille de route et déploiement
+## Feuille de route proposée
 
-Le projet pilote est structuré autour de six étapes successives :
+La feuille de route ci-dessous décrit les étapes envisagées pour un pilote. **Il s’agit d’un scénario de déploiement proposé, et non d’un projet effectivement réalisé.**
 
-| Étape | Objectif principal |
+| Étape | Objectif |
 |---|---|
 | 1. Audit des données | Identifier les sources disponibles et évaluer leur qualité |
-| 2. Chaîne de traitement et labellisation | Organiser la collecte et l'annotation des données |
-| 3. Développement des modèles IA | Concevoir les modèles de détection terrain et cloud |
-| 4. Intégration et tests pilotes | Évaluer les performances en conditions opérationnelles |
-| 5. Industrialisation | Préparer le déploiement progressif et la formation des équipes |
-| 6. Amélioration continue | Suivre les performances des modèles et intégrer les retours d'expérience |
+| 2. Collecte et labellisation | Organiser la collecte et l’annotation des données nécessaires |
+| 3. Conception des modèles | Étudier des modèles de détection adaptés au contexte opérationnel |
+| 4. Intégration et tests pilotes | Évaluer la solution dans un périmètre pilote |
+| 5. Préparation de l’industrialisation | Définir les conditions d’un déploiement progressif et la formation des équipes |
+| 6. Amélioration continue | Suivre les indicateurs et intégrer les retours d’expérience |
 
-La feuille de route prend en compte la validation technique, les tests opérationnels, l'adoption par les utilisateurs et l'amélioration continue.
+## Indicateurs et risques
 
-## 6. Indicateurs de performance et gestion des risques
+Les indicateurs proposés pour évaluer un éventuel pilote comprennent :
 
-Plusieurs indicateurs sont proposés pour évaluer la performance de la solution :
+- Le taux de détection des fraudes.
+- Le taux de faux positifs.
+- Le temps de traitement et l’impact sur les opérations.
+- La fiabilité des modèles.
+- L’adoption et la satisfaction des utilisateurs.
+- Les bénéfices financiers et le retour sur investissement.
 
-- Taux de détection des fraudes.
-- Taux de faux positifs.
-- Temps de traitement et impact sur les opérations.
-- Performance et fiabilité des modèles.
-- Satisfaction et adoption des utilisateurs.
-- Bénéfices financiers et retour sur investissement.
-
-L'étude propose notamment un objectif de taux de faux positifs inférieur à 5 % et un F1-score supérieur ou égal à 0,90 pour les cas complexes. Il s'agit d'objectifs prévisionnels et non de résultats obtenus.
+L’étude mentionne notamment un objectif de taux de faux positifs inférieur à 5 % et un F1-score supérieur ou égal à 0,90 pour les cas complexes. **Ce sont des objectifs prévisionnels, pas des performances mesurées.**
 
 Les principaux risques identifiés sont :
-- L'engorgement opérationnel lié à l'isolement des colis suspects.
-- L'augmentation de la charge de travail des équipes du service client.
-- Les problèmes de qualité et de labellisation des données.
-- Les biais algorithmiques et les enjeux de conformité réglementaire.
-- L'adoption de la solution par les utilisateurs et la conduite du changement.
 
-## 7. IA augmentée par l'expertise humaine et conduite du changement
+- L’engorgement opérationnel si trop de colis sont signalés.
+- L’augmentation de la charge de travail des équipes de contrôle ou du service client.
+- Une qualité ou une labellisation insuffisante des données.
+- Les biais algorithmiques et les enjeux de conformité.
+- Une adoption limitée par les équipes opérationnelles.
 
-Un principe central de la proposition est que l'intelligence artificielle doit augmenter l'expertise humaine et non la remplacer.
+## Conduite du changement
 
-La démarche d'accompagnement du changement repose sur quatre leviers :
+La proposition repose sur l’idée que l’IA doit aider les équipes, sans se substituer à leur expertise ni à leur décision.
 
-1. Communication et sensibilisation.
-2. Formation et acculturation à l'intelligence artificielle.
-3. Co-construction avec les utilisateurs opérationnels.
-4. Boucles de retour d'expérience et amélioration continue.
+Les leviers d’accompagnement envisagés sont :
 
-L'objectif est de faire évoluer les équipes opérationnelles des contrôles manuels répétitifs vers des activités d'analyse et de décision à plus forte valeur ajoutée.
+1. Informer les équipes sur les objectifs et le fonctionnement du dispositif.
+2. Former les utilisateurs à l’utilisation et aux limites de l’outil.
+3. Associer les équipes opérationnelles à la conception et aux tests.
+4. Recueillir leurs retours pour ajuster progressivement le processus.
 
-## 8. Principaux enseignements
+## Mon rôle et le travail collectif
 
-Cette étude de cas a permis d'explorer les liens entre enjeux métiers, stratégie produit, données, intelligence artificielle et transformation opérationnelle.
+Dans le cadre de ce travail académique collectif réalisé par une équipe de cinq personnes, **j’ai rédigé la partie 3 consacrée aux méthodes agiles**.
 
-Elle met notamment en évidence l'importance de :
-- Partir d'une problématique métier clairement identifiée.
-- Évaluer les solutions selon leur valeur, leurs risques et leur faisabilité.
-- Structurer le déploiement en étapes et livrables successifs.
-- Définir des indicateurs de succès mesurables.
-- Impliquer les utilisateurs tout au long de la transformation.
-- Maintenir une supervision humaine des décisions assistées par l'IA.
+Après la rédaction des différentes parties, l’ensemble du travail a été relu et revu collectivement par les membres de l’équipe. Le contenu présenté ici est donc le résultat d’un travail d’équipe, et non d’une production individuelle.
 
-## 9. Périmètre et limites de l'étude
+## Périmètre et limites
 
-Ce travail a été réalisé dans le cadre d'une **étude de cas académique collective** au sein du programme de formation de l'EDHEC Business School consacré à la transformation digitale, à l'intelligence artificielle et aux méthodes agiles.
+Ce dépôt présente une étude de cas académique et une solution envisagée. Il ne décrit pas une mise en production chez La Poste.
 
-Il présente une solution envisagée et une démarche de déploiement. Il ne correspond pas à une mise en production effective chez La Poste.
+Aucun modèle d’intelligence artificielle n’a été entraîné ou déployé dans le cadre de ce travail. Les objectifs de performance et les estimations financières cités sont des hypothèses ou des objectifs proposés, et non des résultats mesurés.
 
-Aucun modèle d'intelligence artificielle n'a été entraîné ou déployé dans le cadre de ce travail académique. Les chiffres de performance et les estimations financières sont des hypothèses illustratives ou des objectifs proposés, et non des résultats mesurés.
+## Contexte académique
 
-## 10. Contexte académique
-
-**Établissement :** EDHEC Business School  
-**Programme :** Transformation digitale, intelligence artificielle et méthodes agiles  
-**Étude de cas :** Fraude à l'affranchissement  
-**Organisation étudiée :** La Poste  
-**Format :** Travail académique collectif  
-**Contributeur :** Damien Alby, au sein d'une équipe de cinq personnes
+- **Établissement :** EDHEC Business School
+- **Programme :** Transformation digitale, intelligence artificielle et méthodes agiles
+- **Étude de cas :** Fraude à l’affranchissement
+- **Organisation étudiée :** La Poste
+- **Format :** Travail académique collectif réalisé par une équipe de cinq personnes
+- **Contribution personnelle :** Rédaction de la partie 3 sur les méthodes agiles, puis relecture collective de l’ensemble du travail
 
 ---
 
-*Ce dépôt présente la démarche de réflexion, l'approche produit et la stratégie de déploiement élaborées dans le cadre de cette étude de cas académique.*
+Ce dépôt synthétise la problématique étudiée, la solution envisagée et la démarche produit proposée dans le cadre du travail académique.
